@@ -1,1 +1,2 @@
-Welcome to the G05_Matador wiki!
+Gruppe 5.
+Udvikling af Matador spil.
