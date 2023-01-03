@@ -27,9 +27,7 @@
 |K13|En spiller der ejer alle grunde i en farve, kan tage doblet leje.|
 |K13_AT|Givet at anden spiller lander på en af disse felter skal spilleren betale dobbelt leje.|
 |K14|En spiller skal kunne købe X antal huse hvis spilleren ejer alle grunde af samme kulør, så spilleren kan tjene mere på sine grunde.|
-|K14_AT|Givet at en spiller køber X antal huse, så skal disse købes “jævnt” dvs. at man kan opføre det første hus på den grund i
-gruppen, man ønsker, men inden hus nr. 2 opføres på en grund, skal der være
-bygget ét hus på hver af de andre grunde i gruppen osv.|
+|K14_AT|Givet at en spiller køber X antal huse, så skal disse købes “jævnt” dvs. at man kan opføre det første hus på den grund i gruppen, man ønsker, men inden hus nr. 2 opføres på en grund, skal der være bygget ét hus på hver af de andre grunde i gruppen osv.|
 |K15|En spiller skal kunne købe et hotel på en grund hvis alle grunde med samme kulør har 4 huse hver, så grunden stiger mere i værdi.|
 |K15_AT|Givet en spiller har 4 huse på hver af sine grunde med samme kulør så kan spilleren købe et hotel på de grunde.|
 |K16|En spiller 1 skal kunne købe en ubebygget grund fra en anden spiller 2 når det er spiller 1’s tur, så spillere kan få mulighed for at bygge huse på deres grunde. |
