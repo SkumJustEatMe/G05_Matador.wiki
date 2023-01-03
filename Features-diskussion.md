@@ -8,6 +8,7 @@
 * dobbelt leje på ubebygget grund hvis alle grunde i samme farve ejes af den samme spiller.
 * man skal kunne bygge huse og hoteller.
 * man skal kunne pantsætte skøder og sælge huse/hoteller.
+* intern handel med skøder, evt. at hver spiller én gang ved dennes tur kan afgive et bud på en anden spillers skøde.
 
 ## GUI features
 * man skal kunne klikke på et felt og få uddybbende detaljer såsom leje og huse/hoteller.
@@ -19,4 +20,3 @@ ___
 * log der printer distribuering af terningkast.
 * hurtigspil (alle grunde uddelt på forhånd)
 * animation for bilerne, når de kører fra felt til felt.
-* intern handel med skøder.
