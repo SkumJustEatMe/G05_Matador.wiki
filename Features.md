@@ -1,5 +1,3 @@
-# Essentielle tilføjelser
-
 ## Fængsels features
 * slå to ens tre gange i streg lander spilleren i fængsel.
 * man kan betale 1000 kr for at komme ud, benytte et "benådningskort" ellers har man tre forsøg(runder) til at slå 2 ens.
