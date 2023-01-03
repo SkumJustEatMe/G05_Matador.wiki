@@ -26,7 +26,23 @@
 |K12_AT|Givet en spiller har siddet i fængsel 3 runder i streg så er spilleren tvunget til at betale 1000 kr. for at komme ud denne runde.|
 |K13|En spiller der ejer alle grunde i en farve, kan tage doblet leje.|
 |K13_AT|Givet at anden spiller lander på en af disse felter skal spilleren betale dobbelt leje.|
-||||
-||||
-||||
-||||
+|K14|En spiller skal kunne købe X antal huse hvis spilleren ejer alle grunde af samme kulør, så spilleren kan tjene mere på sine grunde.|
+|K14_AT|Givet at en spiller køber X antal huse, så skal disse købes “jævnt” dvs. at man kan opføre det første hus på den grund i
+gruppen, man ønsker, men inden hus nr. 2 opføres på en grund, skal der være
+bygget ét hus på hver af de andre grunde i gruppen osv.|
+|K15|En spiller skal kunne købe et hotel på en grund hvis alle grunde med samme kulør har 4 huse hver, så grunden stiger mere i værdi.|
+|K15_AT|Givet en spiller har 4 huse på hver af sine grunde med samme kulør så kan spilleren købe et hotel på de grunde.|
+|K16|En spiller 1 skal kunne købe en ubebygget grund fra en anden spiller 2 når det er spiller 1’s tur, så spillere kan få mulighed for at bygge huse på deres grunde. |
+|K16_AT|Givet en spiller vil købe en ubebygget grund af en anden spiller, så skal spilleren have mulighed for at byde på den anden spilleres grund.|
+|K17|En spiller skal kunne sælge sine hoteller og huse for halv pris til banken så spilleren kan få nogle kontanter hvis pengebeholdningen er lav.|
+|K17_AT|Givet en spiller er ejer af huse og/eller hoteller så kan spilleren sælge disse huse til banken til halv pris.|
+|K18|En spiller skal kunne pantsætte sine ubebyggede grunde så spilleren kan få nogle kontanter i sin pengebeholdning|
+|K18_AT|Givet en spiller ejer en ubebygget grund så skal spilleren have mulighed for at pantsætte denne grund.|
+|K19|En spiller skal kunne købe sin pantsatte grund tilbage med 10% rente, så spilleren også får en lille straf for at pantsætte grund.|
+|K19_AT|Givet en spiller har pantsat en grund skal spilleren have mulighed for at købe grunden tilbage med 10% rente.|
+|k20|Spillet skal når en spiller går fallit ved at lande på en modspillers felt, sælge alle spillerens huse og pantsætte ejendomme og overdrage kontanterne til spilleren der slog den anden spiller ud og derefter sættes grundene til at være uden ejer, så de resterende spillere har en større chance for at vende spillet til deres fordel.|
+|K20_AT|Givet en spiller går fallit ved at lande på en modspillers grund så overdrages alt spillerens værdi i kontanter til modspilleren og grundene sættes uden ejermand.|
+|K21|Spillet skal hvis en spiller går fallit ved at spillet “eliminere” spilleren med bøde eller lign. sætte alle spillerens grunde til at være uden ejermand, så de resterende spillere kan købe grundene.|
+|K21_AT|Givet en spiller går fallit pga. af bøder eller lign. så sættes spillerens grunde til at være uden ejermand.|
+|K22|Spillerne skal mødes af en velkomst skærm hvor det er muligt at vælge antal spillere og indtaste navne på spillerne.|
+|K22_AT|Givet at en spiller vælger antal spillere og indtaster navne så skal spillet derefter begynder med det valgte antal spillere.|
