@@ -13,7 +13,7 @@
 * velkomstskærm.
 
 ## Betalings mode
-* spillet vurdere om en regning kan betales eller ej
+* spillet vurderer om en regning kan betales eller ej
 * spilleren kan sælge huse/hoteller og pantsætte skøder
 * hvis spilleren ikke kan betale sin regning, bliver alle penge efter salg og pantsætning givet til kreditoren. skøder frigives til brættet. 
 ___
