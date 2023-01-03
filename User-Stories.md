@@ -12,17 +12,18 @@
 |K5_AT|Givet en spiller lander på et “Gå i Fængsel”-felt så vil spilleren transporteres til “Fængsel” feltet. |
 |K6|Spilleren kan betale 1000 kr. for at komme ud af fængsel sådan at spillet kan fortsætte efter en spiller er kommet i fængsel.|
 |K6_AT|Givet at en spiller er i fængsel så kan en spiller betale 1000 kr. for at komme ud af fængsel.|
-|K7|||
+|K7|En spiller skal slå en ekstra gang hvis spilleren forinden slår 2 ens sådan at spilleren får mulighed for at rykke hurtigere frem.|
 |K7_AT|||
-|K8|||
-|K9|||
-|K9_AT|||
-|K10|||
-|K10_AT|||
-|K11|||
-|K11_AT|||
-|K12|||
-|K12_AT|||
+|K8|En spiller skal følge feltets anvisninger spilleren lander på hver gang inden spilleren må slå igen, ved to ens sådan at spilleren får ekstra fremskridt.|
+|K8_AT||
+|K9|En spiller skal rykke i fængsel hvis spilleren slår 2 ens 3 gange i streg og dens tur slutter sådan at spillerens tur ikke bare fortsætter for evigt.|
+|K9_AT||
+|K10|En spiller kan bruge løsladelseskort, hvis de er i besiddelse af et, sådan at spillet kan fortsætte efter en spiller er kommet i fængsel.|
+|K10_AT|Givet en spiller er i fængsel så kan spilleren komme ud ved at benytte et løsladelseskort til at komme ud.|
+|K11|En spiller kan slå 2 ens for at komme ud af fængsel, sådan at spillet kan fortsætte efter en spiller er kommet i fængsel.|
+|K11_AT|Givet en spiller er i fængsel så kan spilleren slå 2 ens for at komme ud af fængsel.|
+|K12|En spiller skal betale 1000kr. for at komme ud af fængsel hvis spilleren har siddet der 3 runder i streg, sådan at spilleren ikke sidder i fængsel resten af spillet.|
+|K12_AT|Givet en spiller har siddet i fængsel 3 runder i streg så er spilleren tvunget til at betale 1000 kr. for at komme ud denne runde.|
 |K13|||
 |K13_AT|||
 ||||
