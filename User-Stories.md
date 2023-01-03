@@ -24,8 +24,8 @@
 |K11_AT|Givet en spiller er i fængsel så kan spilleren slå 2 ens for at komme ud af fængsel.|
 |K12|En spiller skal betale 1000kr. for at komme ud af fængsel hvis spilleren har siddet der 3 runder i streg, sådan at spilleren ikke sidder i fængsel resten af spillet.|
 |K12_AT|Givet en spiller har siddet i fængsel 3 runder i streg så er spilleren tvunget til at betale 1000 kr. for at komme ud denne runde.|
-|K13|||
-|K13_AT|||
+|K13|En spiller der ejer alle grunde i en farve, kan tage doblet leje.|
+|K13_AT|Givet at anden spiller lander på en af disse felter skal spilleren betale dobbelt leje.|
 ||||
 ||||
 ||||
