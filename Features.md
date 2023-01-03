@@ -18,7 +18,7 @@
 * hvis spilleren ikke kan betale sin regning, bliver alle penge efter salg og pantsætning givet til kreditoren. skøder frigives til brættet. 
 ___
 
-# Ekstra features
+## Potentielle ekstra features
 * log der printer game states.
 * log der printer distribuering af terningkast.
 * hurtigspil (alle grunde uddelt på forhånd)
