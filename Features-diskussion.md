@@ -13,6 +13,11 @@
 ## GUI features
 * man skal kunne klikke på et felt og få uddybbende detaljer såsom leje og huse/hoteller.
 * velkomstskærm.
+
+## Betalings mode
+* spillet vurdere om en regning kan betales eller ej
+* spilleren kan sælge huse/hoteller og pantsætte skøder
+* hvis spilleren ikke kan betale sin regning, bliver alle penge efter salg og pantsætning givet til kreditoren. skøder frigives til brættet. 
 ___
 
 # Ekstra features
