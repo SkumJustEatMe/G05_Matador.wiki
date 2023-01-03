@@ -14,7 +14,7 @@
 * velkomstskærm.
 ___
 
-## Ekstra features:
+# Ekstra features:
 * log der printer game states.
 * log der printer distribuering af terningkast.
 * hurtigspil (alle grunde uddelt på forhånd)
